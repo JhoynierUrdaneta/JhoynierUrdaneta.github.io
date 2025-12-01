@@ -1,0 +1,130 @@
+/* General */
+body {
+    margin: 0;
+    background: #f5f7fa;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Index */
+.index-container {
+    text-align: center;
+    padding: 50px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #333;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Pages */
+.page-container {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+}
+
+.title {
+    text-align: center;
+    margin-top: 5px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Model layout */
+.model-container {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.form-box, .results-box {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background: #2e7bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f5fd1;
+}
+
+.results-box {
+    min-height: 300px;
+}
+
+/* Evitar que la tabla corte el resto del contenido y asegurar que el canvas quede visible */
+.results-box {
+    overflow: auto;
+}
+
+.results-box canvas {
+    display: block;
+    margin-top: 20px;
+    max-width: 100%;
+    height: auto;
+}
+
+.table-wrapper {
+    width: 100%;
+}
+
+.results-box h3 {
+    text-align: center;
+}
+
+.result-row {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
