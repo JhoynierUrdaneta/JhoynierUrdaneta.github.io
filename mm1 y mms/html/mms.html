@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M/M/s</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <div class="page-container">
+
+        <a href="../index.html" class="back-btn">← Volver</a>
+
+        <h2 class="title">M/M/s</h2>
+
+        <div class="model-container">
+
+            <!-- Formulario -->
+            <div class="form-box">
+                <label>λ tasa de llegada *</label>
+                <input type="number" id="lambda" placeholder="Ej: 5">
+
+                <label>μ tasa de servicio *</label>
+                <input type="number" id="mu" placeholder="Ej: 4">
+
+                <label>Número de servidores (s)</label>
+                <input type="number" id="s" placeholder="Ej: 3">
+
+                <button onclick="calcularMMS()">CALCULAR</button>
+            </div>
+
+            <!-- Resultados -->
+            <div class="results-box" id="resultados">
+                <h3>Resultados</h3>
+                <div id="result-content"></div>
+                <canvas id="chartPn" style="margin-top:20px;"></canvas>
+            </div>
+
+        </div>
+    </div>
+
+<script src="../js/mms.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+</body>
+</html>
